@@ -1,0 +1,97 @@
+{
+  "gloss": [
+    {
+      "id": "prod-1774898973532",
+      "name": "Gloss led Chocolate",
+      "flavor": "Chocolate",
+      "price": "R$ 69,95",
+      "desc": "Breve descrição",
+      "active": true,
+      "stock": 10,
+      "category": "gloss",
+      "full_desc": "Descrição completa do produto...",
+      "benefits": "Lista de benefícios...",
+      "usage": "Como usar o produto...",
+      "ingredients": "Composição química...",
+      "src": "/gloss/upload_1774898980042_1774898980478.jpg",
+      "images": []
+    }
+  ],
+  "news": [
+    {
+      "id": "prod-1774801771408",
+      "name": "Loção Capilar ",
+      "flavor": "Variação",
+      "price": "R$ 129,99",
+      "desc": "Breve descrição",
+      "active": true,
+      "stock": 50,
+      "category": "news",
+      "full_desc": "Descrição completa do produto...",
+      "benefits": "Lista de benefícios...",
+      "usage": "Como usar o produto...",
+      "ingredients": "Composição química...",
+      "src": "/novidades/produtos/upload_1774801787492_1774801787831.jpg",
+      "images": [
+        "/novidades/produtos/upload_1774801790943_1774801790952.jpg",
+        "/novidades/produtos/upload_1774801793525_1774801793535.jpg"
+      ]
+    }
+  ],
+  "future": [
+    {
+      "id": "prod-1774903654738",
+      "name": "Novo Produto",
+      "flavor": "Variação",
+      "price": "R$ 69,99",
+      "desc": "Breve descrição",
+      "active": true,
+      "stock": 50,
+      "category": "future",
+      "full_desc": "Descrição completa do produto...",
+      "benefits": "Lista de benefícios...",
+      "usage": "Como usar o produto...",
+      "ingredients": "Composição química...",
+      "src": "/novidades/produtos/upload_1774903667350_1774903667365.jpg",
+      "images": [
+        "/novidades/produtos/upload_1774903680470_1774903680482.jpg"
+      ]
+    },
+    {
+      "id": "prod-1774902152700",
+      "name": "Loção capilar",
+      "flavor": "60ML",
+      "price": "R$ 97,99",
+      "desc": "asaa",
+      "active": true,
+      "stock": 10,
+      "category": "future",
+      "full_desc": "Descrição completa do produto...",
+      "benefits": "Lista de benefícios...",
+      "usage": "Como usar o produto...",
+      "ingredients": "Composição química...",
+      "src": "/novidades/produtos/upload_1774902164517_1774902164863.jpg",
+      "images": [
+        "/novidades/produtos/upload_1774902171563_1774902171572.jpg"
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "src": "/novidades/propagandas/NOVIDADES_CAPILAR.png",
+      "link": "http://localhost:3000/product/prod-1774801771408",
+      "location": "novidades"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coup-1774903925384",
+      "code": "CAP10",
+      "discount": 10,
+      "expiresAt": "2026-03-30T23:59",
+      "active": true,
+      "scope": "product",
+      "scopeValue": "prod-1774801771408"
+    }
+  ]
+}
