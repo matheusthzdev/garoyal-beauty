@@ -37,6 +37,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className="scroll-smooth">
       <body className={`${outfit.variable} ${bodoni.variable} font-sans antialiased bg-white`}>
+        <Preloader />
         <CartProvider>
           <CartDrawer />
           <WhatsAppFloat />
